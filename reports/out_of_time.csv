@@ -1,0 +1,5 @@
+model,split,ROC-AUC,PR-AUC,default rate
+XGBoost,random hold-out,0.994,0.933,0.018
+XGBoost,out-of-time (newest 20%),0.939,0.581,0.039
+XGBoost (approval-time features only),random hold-out,0.883,0.221,0.018
+XGBoost (approval-time features only),out-of-time (newest 20%),0.813,0.155,0.039

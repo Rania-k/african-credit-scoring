@@ -1,0 +1,2 @@
+# african-credit-scoring
+

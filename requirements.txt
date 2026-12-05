@@ -1,0 +1,14 @@
+# Python 3.10 - 3.12 recommended
+pandas>=2.0
+numpy>=1.24
+# Intel Macs only get PyTorch 2.2.x, which needs NumPy 1.x
+numpy<2; platform_system == "Darwin" and platform_machine == "x86_64"
+scikit-learn>=1.4
+imbalanced-learn>=0.12
+xgboost>=2.0
+torch>=2.2
+matplotlib>=3.7
+seaborn>=0.13
+tabulate>=0.9
+jupyter
+shap>=0.44
